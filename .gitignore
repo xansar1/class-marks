@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+# Passwords and real students never belong in the repository
+.streamlit/secrets.toml
+.env
+*.csv
+*.xlsx
+!data/sample.csv
