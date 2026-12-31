@@ -1,6 +1,10 @@
 # Class marks
 
+**[Open the live app](https://class-marks.streamlit.app)**
+
 Two pages: a tool for teachers, and a study of who leaves college.
+
+Built with Python, Streamlit and scikit-learn, with help from AI.
 
 ## Class marks
 
